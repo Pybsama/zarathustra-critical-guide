@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "release_date": "2026-07-30",
+  "editions": {
+    "zh-CN": {
+      "aggregate": "editions/zh-CN/complete-analysis.md",
+      "markdown": {
+        "line_count": 3027,
+        "character_count": 152688,
+        "han_character_count": 106776,
+        "headings": {
+          "h1": 16,
+          "h2": 182,
+          "h3": 108
+        },
+        "unique_http_url_count": 94,
+        "sha256": "f6b386974623efa78aadccfb92ddac740b5188832a65cbf6a5a42c5047b39db5"
+      }
+    }
+  }
+}
