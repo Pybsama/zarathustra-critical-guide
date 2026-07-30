@@ -128,6 +128,22 @@ class ValidateLanguageTests(unittest.TestCase):
             errors,
         )
 
+    def test_reports_malformed_http_link_schemes_and_unclosed_destinations(self) -> None:
+        with (self.chapters / "01-first.md").open("a", encoding="utf-8") as file_handle:
+            file_handle.write("[bad](https:/example.org)\n")
+            file_handle.write("[bad](http:example.org)\n")
+            file_handle.write("[bad](https://example.org\n")
+
+        errors = validate_language(self.root, "en")
+
+        self.assertTrue(
+            {
+                "Malformed HTTP(S) Markdown link in editions/en/chapters/01-first.md:4: https:/example.org",
+                "Malformed HTTP(S) Markdown link in editions/en/chapters/01-first.md:5: http:example.org",
+                "Malformed HTTP(S) Markdown link in editions/en/chapters/01-first.md:6: https://example.org",
+            }.issubset(errors)
+        )
+
     def test_partial_mode_skips_absent_future_modules_and_aggregate(self) -> None:
         self._write_crosswalk(
             [

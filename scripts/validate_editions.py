@@ -14,7 +14,7 @@ HEADING_PATTERN = re.compile(r"^(#{1,3})\s+(.+)$")
 HEADING_ID_PATTERN = re.compile(
     r"^(#{1,3})\s+(.+?)(?:\s+\{#([A-Za-z0-9][A-Za-z0-9_.:-]*)\})?\s*$"
 )
-MARKDOWN_LINK_PATTERN = re.compile(r"\[[^\]]*\]\((https?://[^)]*)\)")
+MARKDOWN_LINK_PATTERN = re.compile(r"\[[^\]]*\]\(([^)\n]*)(\))?")
 REQUIRED_CROSSWALK_COLUMNS = {"id", "module", "level", "zh-CN", "en", "de"}
 DEFAULT_HAN_LIMITS = {"en": 200, "de": 200}
 
@@ -83,12 +83,15 @@ def malformed_links(markdown: str, display_path: str) -> list[str]:
     for line_number, line in enumerate(markdown.splitlines(), start=1):
         for match in MARKDOWN_LINK_PATTERN.finditer(line):
             url = match.group(1).strip()
+            if not url.startswith(("http:", "https:")):
+                continue
             try:
                 parsed = urlsplit(url)
             except ValueError:
                 parsed = None
             if (
-                parsed is None
+                not match.group(2)
+                or parsed is None
                 or parsed.scheme not in {"http", "https"}
                 or not parsed.netloc
                 or any(character.isspace() for character in url)
