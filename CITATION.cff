@@ -1,0 +1,41 @@
+cff-version: "1.2.0"
+message: >-
+  Please cite the book using the preferred citation below. Rights vary by
+  component; see
+  https://github.com/Pybsama/zarathustra-critical-guide/blob/main/shared/source-policy.md.
+title: "Zarathustra Critical Guide source package"
+type: dataset
+authors:
+  - name: "Pybsama"
+version: "1.0.0"
+date-released: "2026-07-30"
+repository: "https://github.com/Pybsama/zarathustra-critical-guide"
+url: "https://github.com/Pybsama/zarathustra-critical-guide"
+abstract: >-
+  The source package for a Chinese, English, and German critical guide to
+  Friedrich Nietzsche's Thus Spoke Zarathustra. CC BY-SA 4.0 applies only to
+  original project material. Third-party texts, scholarship, editions,
+  translations, websites, fonts, and other external material remain under
+  their own rights and terms; see the source policy linked in the message.
+keywords:
+  - Friedrich Nietzsche
+  - Thus Spoke Zarathustra
+  - Also sprach Zarathustra
+  - philosophy
+  - close reading
+  - translation
+  - Chinese
+  - English
+  - German
+preferred-citation:
+  type: book
+  title: "Zarathustra Critical Guide"
+  authors:
+    - name: "Pybsama"
+  version: "1.0.0"
+  date-published: "2026-07-30"
+  url: "https://github.com/Pybsama/zarathustra-critical-guide"
+  notes: >-
+    CC BY-SA 4.0 applies only to original project material. Third-party
+    material is excluded; see
+    https://github.com/Pybsama/zarathustra-critical-guide/blob/main/shared/source-policy.md.

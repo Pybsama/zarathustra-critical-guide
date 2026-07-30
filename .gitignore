@@ -7,5 +7,6 @@ build/
 dist/
 *.tmp
 *.log
+tmp/
 editorial/
 private/

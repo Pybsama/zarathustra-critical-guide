@@ -2,28 +2,67 @@
   "schema_version": 1,
   "version": "1.0.0",
   "release_date": "2026-07-30",
+  "build_environment": {
+    "python": "3.12.13",
+    "reportlab": "4.4.9",
+    "pypdf": "6.10.0",
+    "invariant_pdf_output": true,
+    "fonts": [
+      {
+        "file": "Songti.ttc",
+        "byte_size": 66933080,
+        "sha256": "6873ac2ccab5c2e74d87d6b690f3773098dd6a6238805363a3b3567f2caf6f47",
+        "subfont_indices": {
+          "body": 6,
+          "bold": 1
+        }
+      },
+      {
+        "file": "Times New Roman.ttf",
+        "byte_size": 824920,
+        "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+      },
+      {
+        "file": "Times New Roman Bold.ttf",
+        "byte_size": 832472,
+        "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+      }
+    ]
+  },
   "editions": {
     "zh-CN": {
       "aggregate": "editions/zh-CN/complete-analysis.md",
       "markdown": {
-        "line_count": 3027,
-        "character_count": 152682,
-        "han_character_count": 106760,
+        "line_count": 3029,
+        "character_count": 153592,
+        "han_character_count": 107219,
         "headings": {
           "h1": 16,
           "h2": 182,
           "h3": 108
         },
         "unique_http_url_count": 94,
-        "sha256": "2e3cd90c63bcf0a385e7751d8b9b9e8a7c5fae17ffa0f3e57bf6fcd8c6e24499"
+        "sha256": "e8e2b0f17ab605ee7b378706d2fcace31b2627a4728d26ff47a0ff01d2546793"
+      },
+      "pdf": {
+        "path": "pdf/zarathustra-analysis-zh.pdf",
+        "page_count": 115,
+        "byte_size": 1383557,
+        "sha256": "0e9a8bdaa68e172761765e958584f5201d1b2d14e1ef67ffd077c1893ccc8606",
+        "h1_heading_coverage": "16/16",
+        "link_annotation_count": 199,
+        "external_uri_annotation_count": 169,
+        "unique_external_uri_count": 94,
+        "deterministic_rebuild_match": true,
+        "verified_at": "2026-07-30"
       }
     },
     "en": {
       "aggregate": "editions/en/complete-analysis.md",
       "markdown": {
-        "line_count": 3027,
-        "word_count": 76390,
-        "character_count": 490948,
+        "line_count": 3031,
+        "word_count": 77068,
+        "character_count": 495660,
         "han_character_count": 0,
         "headings": {
           "h1": 16,
@@ -31,7 +70,47 @@
           "h3": 108
         },
         "unique_http_url_count": 94,
-        "sha256": "7dc25cb40b14c90fb5ddd9f3c32ab6ea9f3aa0570dbe9967a532841bdcbbb6b4"
+        "sha256": "7a7b0400e9eb099d6151a9a21f7d80c4c9ac455c3891c92f8128d28513837649"
+      },
+      "pdf": {
+        "path": "pdf/zarathustra-analysis-en.pdf",
+        "page_count": 146,
+        "byte_size": 682157,
+        "sha256": "900b83fda9438a8297bc3e21004be6aaafa97d618af8a5e92cddaab146f7263d",
+        "h1_heading_coverage": "16/16",
+        "link_annotation_count": 203,
+        "external_uri_annotation_count": 172,
+        "unique_external_uri_count": 94,
+        "deterministic_rebuild_match": true,
+        "verified_at": "2026-07-30"
+      }
+    },
+    "de": {
+      "aggregate": "editions/de/complete-analysis.md",
+      "markdown": {
+        "line_count": 3029,
+        "word_count": 73577,
+        "character_count": 532821,
+        "han_character_count": 0,
+        "headings": {
+          "h1": 16,
+          "h2": 182,
+          "h3": 108
+        },
+        "unique_http_url_count": 94,
+        "sha256": "c36053034e9bd742576d3c965822371bda3e83bd8925141d3893787f649f1e07"
+      },
+      "pdf": {
+        "path": "pdf/zarathustra-analyse-de.pdf",
+        "page_count": 153,
+        "byte_size": 726882,
+        "sha256": "d3c7e231879f7518bfbcfe5b2f790301a8331bb917da69d72fec0358422eac8f",
+        "h1_heading_coverage": "16/16",
+        "link_annotation_count": 204,
+        "external_uri_annotation_count": 172,
+        "unique_external_uri_count": 94,
+        "deterministic_rebuild_match": true,
+        "verified_at": "2026-07-30"
       }
     }
   }
