@@ -7,15 +7,15 @@
       "aggregate": "editions/zh-CN/complete-analysis.md",
       "markdown": {
         "line_count": 3027,
-        "character_count": 152688,
-        "han_character_count": 106776,
+        "character_count": 152682,
+        "han_character_count": 106760,
         "headings": {
           "h1": 16,
           "h2": 182,
           "h3": 108
         },
         "unique_http_url_count": 94,
-        "sha256": "f6b386974623efa78aadccfb92ddac740b5188832a65cbf6a5a42c5047b39db5"
+        "sha256": "2e3cd90c63bcf0a385e7751d8b9b9e8a7c5fae17ffa0f3e57bf6fcd8c6e24499"
       }
     }
   }
