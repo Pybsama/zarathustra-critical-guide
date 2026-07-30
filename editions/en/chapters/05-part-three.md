@@ -310,12 +310,12 @@ The whip, pursuit, and image of female fickleness again expose a politics of gen
 
 At midnight, twelve strokes of the bell sound:
 
-> “The world is deep,  
-> Deeper than day had thought.  
-> Deep is its pain,  
-> Joy—deeper still than heartache.  
-> Pain says: Pass away!  
-> Yet all joy wants eternity—  
+> “The world is deep,<br>
+> Deeper than day had thought.<br>
+> Deep is its pain,<br>
+> Joy—deeper still than heartache.<br>
+> Pain says: Pass away!<br>
+> Yet all joy wants eternity—<br>
 > Wants deep, deep eternity.”
 
 “Joy is deeper than heartache” does not mean that pain is unreal or that more pain is better. Pain seeks an end; joy, complete in itself, desires continuance. If I sincerely will one moment to be eternal, I must also will the whole world that made the moment possible. Joy thereby draws pain into affirmation with it.
@@ -326,7 +326,7 @@ This can still hold only in the first person. I may discover that my joy makes m
 
 Part III concludes with seven stanzas of a courtship song. Each looks back on something Zarathustra loves: prophecy and laughter, the breaking of graves, the mixture of good and evil, sea and adventure, flight, dance, midnight, and futurity. Each returns to the same refrain:
 
-> “Oh, how could I not burn with longing for eternity,  
+> “Oh, how could I not burn with longing for eternity,<br>
 > And for the wedding ring of rings—the ring of return!”
 
 This is the strongest human affirmation in Part III. Zarathustra is no longer only choked by the serpent or struck down by his deepest thought, nor does he leave the animals to speak on his behalf. To marry eternity is to refuse to treat this world as a temporary corridor toward another. Creation, laughter, sea, danger, and midnight—all that he loves—must belong to a whole that requires no compensation elsewhere.

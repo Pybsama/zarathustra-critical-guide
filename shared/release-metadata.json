@@ -17,6 +17,22 @@
         "unique_http_url_count": 94,
         "sha256": "2e3cd90c63bcf0a385e7751d8b9b9e8a7c5fae17ffa0f3e57bf6fcd8c6e24499"
       }
+    },
+    "en": {
+      "aggregate": "editions/en/complete-analysis.md",
+      "markdown": {
+        "line_count": 3027,
+        "word_count": 76390,
+        "character_count": 490948,
+        "han_character_count": 0,
+        "headings": {
+          "h1": 16,
+          "h2": 182,
+          "h3": 108
+        },
+        "unique_http_url_count": 94,
+        "sha256": "7dc25cb40b14c90fb5ddd9f3c32ab6ea9f3aa0570dbe9967a532841bdcbbb6b4"
+      }
     }
   }
 }

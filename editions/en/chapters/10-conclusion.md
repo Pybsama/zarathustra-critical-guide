@@ -30,7 +30,7 @@ What Zarathustra must finally overcome is not “teaching” as such, but three 
 
 The first is the desire to possess the source of meaning. After God’s death, a prophet can easily occupy the vacancy: if I create value, others receive their direction from me. The overhuman can likewise change from a future possibility into a substitute god. The demand that disciples deny their teacher is the first defense. The ass festival shows how unreliable the defense remains, for the impulse to worship rapidly finds a new object.
 
-The second is the desire to own students’ transformation. Teachers often want their students to grow, provided that the growth resembles their design. The distorted face in the mirror, the apostates, and the laughter of the higher humans force Zarathustra to encounter a teaching that has left his hands. Whether he can recognize that a result departing from him—even an apparently absurd one—may still belong to learning determines whether “cocreators” is anything more than an honorific for disciples.
+The second is the desire to own students’ transformation. Teachers often want their students to grow, provided that the growth resembles their design. The distorted face in the mirror, the apostates, and the laughter of the higher humans force Zarathustra to encounter a teaching that has left his hands. Whether he can recognize that a result departing from him—even an apparently absurd one—may still belong to learning determines whether “co-creators” is anything more than an honorific for disciples.
 
 The third is the desire to preserve centrality through care. The danger of pity is not being moved by another person, but fixing a sufferer as “my poor person” and deriving a sense of necessity from that person’s dependence. The opposite posture is equally dangerous: to prove one’s strength by degrading every act of care as weakness and treating departure as self-purification. Zarathustra has to learn a measure within relationship—to help without possessing, accept help without shame, and leave without declaring those who remain to be refuse.
 
@@ -74,7 +74,7 @@ The final sentence calls, “Rise up, great noon!” It does not announce that n
 
 The whole work can be gathered into two mutually limiting sentences:
 
-> No longer receive meaning from another world.  
+> No longer receive meaning from another world.<br>
 > Do not force your meaning to become everyone’s world.
 
 The first comes from Nietzsche’s most penetrating antimetaphysical impulse. The second is not a completed modern ethics already present in the book, but a limit readers must add under pressure from Zarathustra’s repeated pedagogical failures. Without the first, human beings still seek authorization from old gods. Without the second, the creator himself becomes a new god.
