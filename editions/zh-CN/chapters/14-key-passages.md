@@ -14,8 +14,8 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 | 序言第4节，查拉图斯特拉 | `Der Mensch ist ein Seil, geknüpft zwischen Thier und Übermensch,—ein Seil über einem Abgrunde.` | 人是系在动物与超人之间的一根绳，一根悬在深渊上的绳。 | 保留“绳”而不抽象成“过渡阶段”，因为走索者随即使比喻变成肉身事故。 |
 | 序言第4节，查拉图斯特拉 | `dass er ein Übergang und ein Untergang ist` | 因为他是一个过渡和一个下沉。 | 译作“因为人既是过渡，也是下沉”。“下沉”保存序言的空间运动与太阳回声，亦可作“消逝”，以突出牺牲、衰亡和自我耗散；中文无法自动保存 `Übergang/Untergang` 的声响配对。 |
 | 序言第5节，查拉图斯特拉 | `man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können` | 人必须在自身中仍有混沌，才能生出一颗舞蹈的星。 | 保留“生出”而非“创造”，使混沌、怀孕和男性先知借用生育身体的关系仍可见。 |
-| 第一部《论三种变形》，查拉图斯特拉 | `Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad.` | 孩子是无辜和遗忘，是新开端、游戏和一个自行滚动的轮。 | 译作“孩子是无辜与遗忘，是一次新开始、一场游戏、一只自行滚动的轮”。它不是道德纯洁的幼儿崇拜。 |
-| 第一部《论身体的蔑视者》，查拉图斯特拉 | `Leib bin ich ganz und gar, und Nichts ausserdem` | 我完完全全是身体，此外无物。 | 保留断言强度；`Leib` 在本篇是有感受和组织能力的活身体，不宜淡化成“身体很重要”。 |
+| 第一部《论三种变形》，查拉图斯特拉 | `Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad, eine erste Bewegung, ein heiliges Ja-sagen.` | 孩子是无辜和遗忘，是一个新开端、一场游戏、一只自行滚动的轮、一次最初的运动、一个神圣的说“是”。 | 译作“孩子是无辜与遗忘，是一次新开始、一场游戏、一只自行滚动的轮、一次初始运动、一个神圣的肯定”。完整保留创造序列，但不把它误读成对道德纯洁童年的崇拜。 |
+| 第一部《论身体的蔑视者》，觉醒者／知者（由查拉图斯特拉引述或拟声） | `Leib bin ich ganz und gar, und Nichts ausserdem` | 我完完全全是身体，此外无物。 | 保留嵌套声部和断言强度；`Leib` 在本篇是有感受和组织能力的活身体，不宜淡化成“身体很重要”。 |
 | 第一部《论朋友》，查拉图斯特拉 | `Ich und Mich sind immer zu eifrig im Gespräche` | “我”与“我自己”总是过于热衷交谈。 | 译作“我与自身总在过分热烈地交谈”。`Ich/Mich` 的格位游戏难以照搬，重点是独白需要第三者打断。 |
 | 第一部《论赠予的德性》，查拉图斯特拉 | `Man vergilt einem Lehrer schlecht, wenn man immer nur der Schüler bleibt.` | 如果一个人一直只是学生，便是对教师不好的报答。 | 译作“永远只做学生，是对教师最坏的报答。”它由教师说出，仍保留“命令学生独立”的悖论。 |
 | 第二部《论自我克服》，生命对查拉图斯特拉说，后由他转述 | `Nur, wo Leben ist, da ist auch Wille: aber nicht Wille zum Leben, sondern—so lehre ich’s dich—Wille zur Macht!` | 只有在生命所在之处才有意志；但不是求生意志，而是——我是这样教你的——权力意志。 | “权力”不软化成“潜能”，也不预先缩成政治职位；插语必须保留，因为它显出生命先教查拉图斯特拉、他再转述给听众的声部层级。 |
@@ -25,7 +25,7 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 | 第三部《康复者》，鹰与蛇 | `Alles geht, Alles kommt zurück; ewig rollt das Rad des Seins.` | 一切离去，一切归来；存在之轮永远滚动。 | 保留直陈语气，同时注明是动物之歌。查拉图斯特拉随后称它们为“手摇风琴”，公式并未获得无条件认证。 |
 | 第三部《七印》，查拉图斯特拉 | `dem hochzeitlichen Ring der Ringe,—dem Ring der Wiederkunft!` | 那众环的婚戒——复归之环。 | `Wiederkunft` 在副歌中译“复归”，标题和概念讨论仍用通行的“永恒轮回”；婚姻欲望不能被抽成圆形宇宙图。 |
 | 第四部《夜行者之歌》第11节，查拉图斯特拉 | `Lust will aller Dinge Ewigkeit, will tiefe, tiefe Ewigkeit!` | 喜悦要一切事物的永恒，要深深的永恒。 | `Lust` 此处以“喜悦”为主译，以保持副歌的可读性，但还含欲求、享受、欢悦乃至感官快感；`Lust will ...` 把喜悦写成主动欲求自身、复归和整个世界的力量。“欲乐／欢悦／快感”只提示这项语义损失，不要求替换全书主译。第12节众人唱的是略有差异的圆舞歌副歌，不能反过来给这句标作合唱；`aller Dinge` 也不可省去。 |
-| 第四部多篇，驴 | `I-A` | 咿——啊。 | 德语驴叫在字形和声音上靠近 `Ja`。中文拟声无法同时保存双关，正文保留 `I-A/Ja` 并解释；不能直接把驴叫译成“是”，否则喜剧机关消失。 |
+| 第四部多篇，主要为驴；《驴之庆典》第1节由查拉图斯特拉复诵 | `I-A` | 咿——啊。 | 德语驴叫在字形和声音上靠近 `Ja`；查拉图斯特拉在《驴之庆典》第1节也把它喊得比驴更响。中文拟声无法同时保存双关，正文保留 `I-A/Ja` 并解释；不能直接译成“是”，否则喜剧机关及主人公被卷入仪式的反讽都会消失。 |
 | 第三部《走过》，查拉图斯特拉 | `wo man nicht mehr lieben kann, da soll man—vorübergehn!` | 在不能再爱的地方，人就应当走过去。 | 译作“在不能再爱的地方，人就应当走过。”`vorübergehen` 既是经过、离开，也可能成为逃避关系义务的漂亮借口。 |
 
 ## 从这些句子可以得到什么

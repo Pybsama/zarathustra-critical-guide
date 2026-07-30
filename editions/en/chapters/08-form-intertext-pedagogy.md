@@ -128,7 +128,7 @@ The songs of Part IV break completion open again. The magician captures the gues
 
 ## VIII. How Animals Approach, Rewrite, and Make Light of the Deepest Thought
 
-Eagle, serpent, camel, lion, child, sheep, flies, tarantula, dog, shepherd, cow, and ass populate the book. They do not form a stable table of codes.
+Animal figures such as the eagle, serpent, camel, lion, sheep, flies, tarantula, dog, cow, and ass, together with animal-related scenes involving the child and the shepherd, populate the book. They do not form a stable table of codes.
 
 In the Prologue, eagle and serpent are explicitly companions of pride and cleverness; later a serpent enters the shepherd’s throat and then, as a friend, cares for Zarathustra. Fixing “serpent” as evil or recurrence makes these changes of role impossible to explain.
 

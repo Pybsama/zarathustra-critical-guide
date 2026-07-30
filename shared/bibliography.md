@@ -1,6 +1,6 @@
 # Shared Bibliography
 
-This bibliography normalizes the sources actually used by the Chinese edition. Each record has one stable ID and one bibliographic identity; links are verification or access pointers, not evidence that the linked material is covered by this project's licence. The four eKGWB part links deliberately retain `http`, because those are the stable public addresses recorded and tested by the source edition.
+This bibliography normalizes the core editions, scholarship, and reference sources used across the three editions. It is not an exhaustive registry of every chapter locator, preview page, archive fallback, or alternate access route linked in the prose. Each record has one stable ID and one bibliographic identity; links are verification or access pointers, not evidence that the linked material is covered by this project's licence. The four eKGWB part links deliberately retain `http`, because those are the stable public addresses recorded and tested by the source edition.
 
 ### BIB-001 — *Also sprach Zarathustra* (eKGWB)
 - Type: edition
@@ -180,7 +180,7 @@ This bibliography normalizes the sources actually used by the Chinese edition. E
 - Edition or date: Königshausen & Neumann, 2015
 - Citation: Dagmar Kiesel, *Selbstaufhebung der Person in “Also sprach Zarathustra” IV: Warum die höheren Menschen in Zarathustras Höhle sitzen* (Würzburg: Königshausen & Neumann, 2015).
 - Use note: Supports the competing reading of the higher humans as dramatized internal drives and perspectives of Zarathustra.
-- Links: [FAU research record](https://cris.fau.de/publications/124022184/?lang=de_DE)
+- Links: [FAU research record](https://cris.fau.de/publications/124022184/)
 
 ### BIB-021 — *Nietzsche’s Middle Period*
 - Type: monograph
@@ -360,7 +360,7 @@ This bibliography normalizes the sources actually used by the Chinese edition. E
 - Edition or date: In *The Oxford Handbook of Nietzsche*, 2013
 - Citation: Julian Young, “Nietzsche and Women,” in *The Oxford Handbook of Nietzsche* (Oxford: Oxford University Press, 2013).
 - Use note: Used to locate the sharper anti-feminist and misogynistic turn around 1883 and the period of *Zarathustra*.
-- Links: [Oxford Academic chapter](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162?login=false)
+- Links: [Oxford Academic chapter](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162)
 
 ### BIB-041 — “‘Unter Töchtern der Wüste’”
 - Type: article
@@ -521,5 +521,5 @@ This bibliography normalizes the sources actually used by the Chinese edition. E
 - Title: “Warum Nietzsche Weltdokumentenerbe ist”
 - Edition or date: Klassik Stiftung Weimar magazine, 11 April 2025
 - Citation: Helmut Heit, “Warum Nietzsche Weltdokumentenerbe ist,” Klassik Stiftung Weimar, 11 April 2025.
-- Use note: Institutional account confirming that Colli and Montinari were permitted to work from the Weimar originals during the 1960s and that their German critical edition of Nietzsche's works and letters was founded in 1967. The page does not itself state the frozen Chinese edition's exact 1961 archival-access or 1964 Italian-publication dates, which therefore require separate evidence and must not be attributed to this source.
+- Use note: Institutional account confirming that Colli and Montinari were permitted to work from the Weimar originals during the 1960s, that the German critical edition of Nietzsche's works and letters was founded in 1967, and that the familiar *Will to Power* was a posthumous archival compilation rather than a book published by Nietzsche. The page does not state the exact 1961 decision date or the 1964 start of Italian publication; those dates are supported separately by BIB-057.
 - Links: [Klassik Stiftung Weimar article](https://magazin.klassik-stiftung.de/de/helmut-heit/)

@@ -124,7 +124,7 @@
 
 他等待的不是这些人，而是自己的孩子和会笑的狮子。来客比市场群众更高，因为他们不再相信旧角色，却仍是过渡者。可查拉图斯特拉用好血统、强健身体、端正肢体和纯镜标准衡量他们，暴露出等级主义与健全身体规范。所谓“不够强”究竟是可改变的精神状况，还是身体和出身筛选，文本故意混在一起。
 
-这些人物也存在两条竞争读法。社会历史读法把他们看作欧洲现代性的讽刺类型：王权、科学、艺术、宗教、弃财和自由精神各有一种失败。Dagmar Kiesel 提出的内部戏剧读法则把他们视为查拉图斯特拉自身冲突驱力和姿态的分裂显形：魔术师放大他的诗人性，良心者放大他的窄诚实，影子放大他的无家漂流，教皇暴露他的秘密虔敬。[研究摘要](https://cris.fau.de/publications/124022184/?lang=de_DE) 前者保存社会批判，后者解释“呼救者坐在我自己的洞穴里”；两者都不宜独占人物。
+这些人物也存在两条竞争读法。社会历史读法把他们看作欧洲现代性的讽刺类型：王权、科学、艺术、宗教、弃财和自由精神各有一种失败。Dagmar Kiesel 提出的内部戏剧读法则把他们视为查拉图斯特拉自身冲突驱力和姿态的分裂显形：魔术师放大他的诗人性，良心者放大他的窄诚实，影子放大他的无家漂流，教皇暴露他的秘密虔敬。[研究摘要](https://cris.fau.de/publications/124022184/) 前者保存社会批判，后者解释“呼救者坐在我自己的洞穴里”；两者都不宜独占人物。
 
 预言者打断高谈，提醒大家先吃饭：难道要用演说喂饱我们？国王拿出驴背上的酒，众人准备面包、羊肉、根茎和水果。两位国王也做厨子，临时共同体靠共同劳动和食欲形成，而非先取得教义一致。
 
@@ -306,6 +306,6 @@
 ## 解释依据
 
 - [Paul S. Loeb：第三部结局与第四部地位之争](https://www.cambridge.org/core/books/abs/death-of-nietzsches-zarathustra/great-noon/A0BD899DE40C097C0CCB5BBC102F731D)
-- [Dagmar Kiesel：更高的人作为内部多重视角](https://cris.fau.de/publications/124022184/?lang=de_DE)
+- [Dagmar Kiesel：更高的人作为内部多重视角](https://cris.fau.de/publications/124022184/)
 - [Michioki Katsu：第四部的怜悯考验与共同庆典](https://www.jstage.jst.go.jp/article/philosophy/2012/63/2012_185/_article/-char/ja)
 - [Michael L. Frazer：同情、脆弱性与力量](https://www.cambridge.org/core/journals/review-of-politics/article/abs/compassion-of-zarathustra-nietzsche-on-sympathy-and-strength/34006AF19CE58112EEE92A9DA218DD58)

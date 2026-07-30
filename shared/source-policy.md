@@ -10,9 +10,9 @@ The public-domain status of the underlying German text does not make a modern tr
 
 ## 2. Project working translations
 
-The Chinese, English, and German analytical prose and each **project working translation** of a quoted passage are original project contributions. They are revised for local argument, voice, grammar, and context. They do not claim to replace eKGWB, a scholarly critical edition, or a published translation.
+The Chinese, English, and German analytical prose and each **project working translation** of a quoted passage are project-authored contributions prepared from the German for this edition. They are revised for local argument, voice, grammar, and context. They do not claim to replace eKGWB, a scholarly critical edition, or a published translation.
 
-Where a German ambiguity cannot be carried into another language, the project records the loss or trade-off instead of calling one rendering uniquely correct. English and German editions are independent analytical rewritings from the frozen Chinese argument and shared apparatus, not copies of a copyrighted modern translation.
+Where a German ambiguity cannot be carried into another language, the project records the loss or trade-off instead of calling one rendering uniquely correct. English and German editions are independent analytical rewritings from the frozen Chinese argument and shared apparatus; no copyrighted modern translation serves as their base text. After the English key-passage appendix was drafted afresh from German context, a cumulative phrase-overlap audit was used to identify and rebuild high-similarity rows. Because short quotations are strongly constrained by the source language, some ordinary formulations may still converge; such convergence is not treated as permission to reproduce a published translation without attribution.
 
 ## 3. Short quotation practice
 

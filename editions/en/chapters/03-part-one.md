@@ -90,7 +90,7 @@ More disturbingly, Zarathustra requires the judges, before they kill, to justify
 
 ## 7. Writing, Trees, and the Preachers of Death
 
-“On Reading and Writing” contains many famous lines: “Of all that is written, I love only what a person has written with their own blood”; “I would believe only in a god who knew how to dance”; “We should count every day lost on which we have not danced at least once.” Read together, they concern not literary taste but the way thought acquires bodily weight.
+“On Reading and Writing” contains two lines often paired with one another: “Of all that is written, I love only what a person has written with their own blood” and “I would believe only in a god who knew how to dance.” The third line often grouped with them—“We should count every day lost on which we have not danced at least once”—appears only later, in Part III, “On Old and New Tablets” §23. Read together, these sentences concern not literary taste but the way thought acquires bodily weight.
 
 Writing in blood is not an instruction to self-harm. It opposes writing that costs its author nothing in life: can the writer make rhythm, judgment, and personal transformation answer to one another? Zarathustra also says that once everyone learns to read and write, writing and thought will be corrupted. This is unmistakable cultural elitism. He suspects that mass literacy makes language cater to whatever is understood most quickly and applauded most easily. Yet the prologue has already shown that language spoken from a solitary height may fail to find any audience at all. Rarity is no guarantee of depth.
 

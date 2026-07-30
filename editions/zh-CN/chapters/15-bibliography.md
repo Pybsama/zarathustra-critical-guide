@@ -6,7 +6,7 @@
 
 - Friedrich Nietzsche, *Also sprach Zarathustra*，eKGWB 数字校勘文本：[第一部](http://www.nietzschesource.org/eKGWB/Za-I)、[第二部](http://www.nietzschesource.org/eKGWB/Za-II)、[第三部](http://www.nietzschesource.org/eKGWB/Za-III)、[第四部](http://www.nietzschesource.org/eKGWB/Za-IV)；Nietzsche Source 当前只在这些地址稳定响应，故保留 `http`。它们是本专论关键定字的首选校勘体系与分部版本入口，实际完成层级以各部可追溯记录为准；序言与第一部现有记录只支持公共德文文本交叉核对，不暗示全部引句均已逐项完成 eKGWB 校勘。
 - Friedrich Nietzsche, [*Also sprach Zarathustra: Ein Buch für Alle und Keinen*，Project Gutenberg ebook 7205](https://www.gutenberg.org/ebooks/7205)；用于全文检索、篇章顺序与短句初核，不替代 eKGWB 的版本判断。
-- Friedrich Nietzsche, [*Also sprach Zarathustra*，Textlog 分篇索引](https://www.textlog.de/nietzsche/schriften/zarathustra)；用于给各章分析提供可直接复核的篇章锚点。
+- Friedrich Nietzsche, [*Also sprach Zarathustra*，Textlog 分篇索引](https://www.textlog.de/nietzsche/schriften/zarathustra/also-sprach-zarathustra)；用于给各章分析提供可直接复核的篇章锚点。
 - Friedrich Nietzsche, [*Also sprach Zarathustra IV*，Bibliotheca Augustana](https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Nietzsche/nie_zar4.html)；用于交叉核对第四部全文及其篇章边界。
 - Friedrich Nietzsche, *Die fröhliche Wissenschaft*，[第二版序言](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/vorrede)、[§125“Der tolle Mensch”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch)、[§341“Das grösste Schwergewicht”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/das-groesste-schwergewicht)与[§342“Incipit tragoedia”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/incipit-tragoedia)；用于追踪 `incipit parodia`、“上帝之死”、永恒轮回试验及《查拉图斯特拉》开端的前史。
 - Friedrich Nietzsche, [*Ecce Homo*，“Also sprach Zarathustra”章](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/ecce-homo/chapter/11/)；用于核对尼采晚年对作品生成、音乐性和肯定问题的回顾性自述。
@@ -26,7 +26,7 @@
 - Stanley Rosen, *The Mask of Enlightenment: Nietzsche’s Zarathustra*, Cambridge University Press, 1995；用于讨论先知面具、启蒙姿态及其自我问题化。
 - Robert Gooding-Williams, [*Zarathustra’s Dionysian Modernism*](https://www.sup.org/books/theory-and-philosophy/zarathustras-dionysian-modernism), Stanford University Press, 2002；用于把永恒轮回理解为由情节逐步演出的思想戏剧，并连接身体、现代主义与政治问题。
 - Paul S. Loeb, [*The Death of Nietzsche’s Zarathustra*](https://www.cambridge.org/core/books/the-death-of-nietzsches-zarathustra/B601A13713F99AA2A9CAB0507DF06AF3), Cambridge University Press, 2010；用于永恒轮回的宇宙论强读、主人公死亡叙事及第四部地位之争。
-- Dagmar Kiesel, [*Selbstaufhebung der Person in “Also sprach Zarathustra” IV: Warum die höheren Menschen in Zarathustras Höhle sitzen*](https://cris.fau.de/publications/124022184/?lang=de_DE), Königshausen & Neumann, 2015；用于把“更高的人”解释为查拉图斯特拉内部冲突驱力和视角的戏剧化分裂。
+- Dagmar Kiesel, [*Selbstaufhebung der Person in “Also sprach Zarathustra” IV: Warum die höheren Menschen in Zarathustras Höhle sitzen*](https://cris.fau.de/publications/124022184/), Königshausen & Neumann, 2015；用于把“更高的人”解释为查拉图斯特拉内部冲突驱力和视角的戏剧化分裂。
 - Ruth Abbey, [*Nietzsche’s Middle Period*](https://academic.oup.com/book/4955), Oxford University Press, 2000；用于区分中期作品与《查拉图斯特拉》时期的性别、友谊和个体性立场。
 - John Richardson, [*Nietzsche’s System*](https://academic.oup.com/book/25544), Oxford University Press, 1996；用于呈现权力意志、价值与视角主义的系统性强读。
 - Bernard Reginster, [*The Affirmation of Life: Nietzsche on Overcoming Nihilism*](https://books.google.com/books/about/The_Affirmation_of_Life.html?id=9_Y47pavtUEC), Harvard University Press, 2006；用于钢人化“克服虚无主义—权力意志—生命肯定”的连贯解释路线。
@@ -49,7 +49,7 @@
 - Ian D. Dunkle, [“Nietzsche’s Concept of Health”](https://journals.publishing.umich.edu/ergo/article/id/2235/download/pdf/), *Ergo: An Open Access Journal of Philosophy*, 2022；用于把健康理解为回应自身动力处境的能力，并讨论其与功能损伤的相容性。
 - Gary Shapiro, [“Dogs, Domestication, and the Ego”](https://scholarship.richmond.edu/philosophy-faculty-publications/71/), in *A Nietzschean Bestiary: Becoming Animal Beyond Docile and Brutal*, 2004；用于辨析狗、蛇、鹰等动物声部如何共同承载永恒轮回的戏剧呈现。
 - Ruth Abbey, [“One Cannot Be Too Kind about Women”](https://academic.oup.com/book/4955/chapter-abstract/147401553), in *Nietzsche’s Middle Period*, 2000；用于呈现中期作品中较非本质主义、较少敌意的女性观。
-- Julian Young, [“Nietzsche and Women”](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162?login=false), in *The Oxford Handbook of Nietzsche*, 2013；用于定位 1883 年前后反女权和厌女表达的明显转折。
+- Julian Young, [“Nietzsche and Women”](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162), in *The Oxford Handbook of Nietzsche*, 2013；用于定位 1883 年前后反女权和厌女表达的明显转折。
 - Dagmar Kiesel, [“‘Unter Töchtern der Wüste’: Islamische Sinnlichkeit und christliche Sexualfeindlichkeit bei Nietzsche”](https://doi.org/10.1515/9783110606478-020), in Marco Brusotti, Michael McNeal, Corinna Schubert and Herman Siemens, eds., *European/Supra-European: Cultural Encounters in Nietzsche’s Philosophy*, De Gruyter, 2020, pp. 313–332；用于把“伊斯兰感性”作为反基督教禁欲的竞争性解释，同东方主义批判并列。
 - Michel Foucault, [“Nietzsche, Genealogy, History”](https://doi.org/10.1515/9781501741913-008), trans. Donald F. Bouchard and Sherry Simon, in Donald F. Bouchard, ed., *Language, Counter-Memory, Practice: Selected Essays and Interviews*, Cornell University Press, 1977, pp. 139–164；法文原文发表于 1971 年，用于追踪谱系对起源、连续史、出身、涌现和身体的重构。
 - Michioki Katsu, [“Entwürfen und Thematik von *Zarathustra IV*”](https://www.jstage.jst.go.jp/article/philosophy/2012/63/2012_185/_article/-char/en), *Philosophy (Tetsugaku)*, 2012；用于第四部草稿、怜悯考验、共同欢庆与驴节双义的分析。
@@ -69,3 +69,5 @@
 - Klassik Stiftung Weimar, [*Nietzsche in National Socialism: A Small Exhibition on a Major Topic*](https://doi.org/10.26013/ksw.pub_00000877), 2025；用于核查尼采档案馆、Baeumler、纳粹机构化接受及纳粹内部差异。
 - Klassik Stiftung Weimar, [“Die gefälschten Briefe der Elisabeth Förster-Nietzsche”](https://blog-archiv.klassik-stiftung.de/die-gefaelschten-briefe-der-elisabeth-foerster-nietzsche/)；用于核对伪造书信的具体档案事实，不把它外推为对全部文本和接受史的解释。
 - [Notre Dame Philosophical Reviews：*Nietzsche’s Great Politics* 书评](https://ndpr.nd.edu/reviews/nietzsches-great-politics/)；用于区分尼采的政治哲学、可能的实际议程与战后去政治化解释。
+- Stanford University Press，[*The Complete Works of Friedrich Nietzsche*](https://www.sup.org/nietzsche)，系列说明，访问于 2026 年 7 月 30 日；用于精确版本史：Colli 与 Montinari 于 1961 年决定建立以魏玛尼采笔记本为基础的定本式批校本，意大利文卷册从 1964 年起出版，德文和法文卷册从 1967 年起出版。
+- Helmut Heit，[“Warum Nietzsche Weltdokumentenerbe ist”](https://magazin.klassik-stiftung.de/de/helmut-heit/)，Klassik Stiftung Weimar，2025 年 4 月 11 日；作为机构材料，用于确认 Colli 与 Montinari 自 1960 年代依据魏玛原件工作、德文批校本工程于 1967 年创立，以及《权力意志》的身后编纂物性质；不用于证明精确的 1961 或 1964 年日期。

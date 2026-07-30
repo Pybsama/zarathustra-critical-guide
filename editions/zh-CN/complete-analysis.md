@@ -586,7 +586,7 @@ Robert Pippin 抓住了这场失败的要害：问题不是群众缺少一个更
 
 ## 七、写作、树木与死亡说教者
 
-《论阅读与写作》的名句很多：“在一切文字中，我只爱一个人用自己的血写出的东西”；“我只相信一个会跳舞的神”；“我们应把每一个没有跳过一次舞的日子视作损失”。把它们连在一起看，重点不在文艺趣味，而在思想怎样获得身体重量。
+《论阅读与写作》有两句常被并置的名言：“在一切文字中，我只爱一个人用自己的血写出的东西”；“我只相信一个会跳舞的神”。另一句常与它们合读的“我们应把每一个没有跳过一次舞的日子视作损失”，实际到第三部《旧榜与新榜》第23节才出现。把这些句子放在一起看，重点不在文艺趣味，而在思想怎样获得身体重量。
 
 用血写作不是要求自残。它反对一种没有生活代价的写作：作者能否让节奏、判断和自身的变化彼此负责？查拉图斯特拉同时说，人人学会读写以后，写作和思想会败坏。这是明显的文化精英主义。他怀疑普及会让语言迎合最快理解、最容易鼓掌的人。可序言已经表明，独居者的高处语言也可能完全找不到听众。稀少并不保证深刻。
 
@@ -1571,7 +1571,7 @@ Robert Pippin 抓住了这场失败的要害：问题不是群众缺少一个更
 
 他等待的不是这些人，而是自己的孩子和会笑的狮子。来客比市场群众更高，因为他们不再相信旧角色，却仍是过渡者。可查拉图斯特拉用好血统、强健身体、端正肢体和纯镜标准衡量他们，暴露出等级主义与健全身体规范。所谓“不够强”究竟是可改变的精神状况，还是身体和出身筛选，文本故意混在一起。
 
-这些人物也存在两条竞争读法。社会历史读法把他们看作欧洲现代性的讽刺类型：王权、科学、艺术、宗教、弃财和自由精神各有一种失败。Dagmar Kiesel 提出的内部戏剧读法则把他们视为查拉图斯特拉自身冲突驱力和姿态的分裂显形：魔术师放大他的诗人性，良心者放大他的窄诚实，影子放大他的无家漂流，教皇暴露他的秘密虔敬。[研究摘要](https://cris.fau.de/publications/124022184/?lang=de_DE) 前者保存社会批判，后者解释“呼救者坐在我自己的洞穴里”；两者都不宜独占人物。
+这些人物也存在两条竞争读法。社会历史读法把他们看作欧洲现代性的讽刺类型：王权、科学、艺术、宗教、弃财和自由精神各有一种失败。Dagmar Kiesel 提出的内部戏剧读法则把他们视为查拉图斯特拉自身冲突驱力和姿态的分裂显形：魔术师放大他的诗人性，良心者放大他的窄诚实，影子放大他的无家漂流，教皇暴露他的秘密虔敬。[研究摘要](https://cris.fau.de/publications/124022184/) 前者保存社会批判，后者解释“呼救者坐在我自己的洞穴里”；两者都不宜独占人物。
 
 预言者打断高谈，提醒大家先吃饭：难道要用演说喂饱我们？国王拿出驴背上的酒，众人准备面包、羊肉、根茎和水果。两位国王也做厨子，临时共同体靠共同劳动和食欲形成，而非先取得教义一致。
 
@@ -1753,7 +1753,7 @@ Robert Pippin 抓住了这场失败的要害：问题不是群众缺少一个更
 ## 解释依据
 
 - [Paul S. Loeb：第三部结局与第四部地位之争](https://www.cambridge.org/core/books/abs/death-of-nietzsches-zarathustra/great-noon/A0BD899DE40C097C0CCB5BBC102F731D)
-- [Dagmar Kiesel：更高的人作为内部多重视角](https://cris.fau.de/publications/124022184/?lang=de_DE)
+- [Dagmar Kiesel：更高的人作为内部多重视角](https://cris.fau.de/publications/124022184/)
 - [Michioki Katsu：第四部的怜悯考验与共同庆典](https://www.jstage.jst.go.jp/article/philosophy/2012/63/2012_185/_article/-char/ja)
 - [Michael L. Frazer：同情、脆弱性与力量](https://www.cambridge.org/core/journals/review-of-politics/article/abs/compassion-of-zarathustra-nietzsche-on-sympathy-and-strength/34006AF19CE58112EEE92A9DA218DD58)
 
@@ -2255,7 +2255,7 @@ Stegmaier 的读法可以被推到很强：场景不断拆毁脱离语境的教�
 
 ## 八、动物怎样接近、改写又说轻最深思想
 
-鹰、蛇、骆驼、狮子、孩子、羊、苍蝇、狼蛛、狗、牧人、牛和驴遍布全书。动物并非固定密码表。
+鹰、蛇、骆驼、狮子、羊、苍蝇、狼蛛、狗、牛和驴等动物形象，以及孩子和牧人所处的与动物相关的场景，遍布全书。它们并非固定密码表。
 
 鹰和蛇在序言中被明说为骄傲与明智的伙伴；蛇后来进入牧人喉咙，又以朋友身份照护查拉图斯特拉。若把“蛇”固定为邪恶或轮回，角色变化便无法解释。
 
@@ -2555,7 +2555,7 @@ SEP 所概括的完善主义／反政治路线据此主张，尼采主要关心�
 
 这条纠偏史跨越一九四五年前后，不能统称为“战后恢复”。Karl Jaspers 的《尼采》初版于一九三六年：它在纳粹统治期以存在哲学的整体解释抵抗把尼采收编为政治教义，但并非纯粹为政治论战而写，也付出了把尼采导向超越、沟通与存在问题的解释代价。Walter Kaufmann 一九五〇年的专著则属于战后英语世界的声誉重建：它强力反驳“纳粹哲学家”形象，把尼采带回心理学、艺术、存在与个人创造，同时也开启了可能去政治化的解释传统。
 
-Colli 与 Montinari 进行的则是战后语文学重建：Montinari 一九六一年进入魏玛手稿工作，相关新版从一九六四年起出版，德文批校本工程于一九六七年建立。他们依据手稿恢复笔记年代、次序和文本层级；证明通行《权力意志》不能作为尼采最后体系的直接校勘基础，主要来自这项工作，而不是前述哲学重释。[Klassik Stiftung Weimar 对这项校勘史的说明](https://www.klassik-stiftung.de/en/your-visit/exhibition/nietzsche-weimar-ddr/) 三类贡献分别是纳粹统治期的反挪用、战后英语声誉重建和战后文献学批校，彼此配合，证据性质并不相同。
+Colli 与 Montinari 进行的则是战后语文学重建，而不是以哲学重释为主的重建。一九六一年，他们判定现存德文版本之间的矛盾要求建立一部以魏玛实际笔记本为基础的定本式批校本；意大利文卷册从一九六四年起出版，德文和法文卷册从一九六七年起出版。[Stanford University Press 的系列史](https://www.sup.org/nietzsche)支持一九六一、一九六四、一九六七这组精确年代。[Helmut Heit 为 Klassik Stiftung Weimar 撰写的机构说明](https://magazin.klassik-stiftung.de/de/helmut-heit/)则独立确认二人在一九六〇年代依据魏玛原件工作、德文批校本工程于一九六七年创立，以及通行《权力意志》属于身后编纂物而非尼采本人出版的著作。他们从原件重新编辑尼采的著作、笔记和书信，由此建立起区分生前出版作品、笔记材料与后来的档案编纂物的可靠校勘基础。主要是这项语文学重建，而不是前述哲学重释，动摇了把通行《权力意志》当作尼采最后体系之直接文本基础的做法。三类贡献分别是纳粹统治期的反挪用、战后英语声誉重建和战后文献学批校，彼此配合，证据性质并不相同。
 
 这项恢复是必要的，却可能形成反向神话：妹妹一人伪造一切，尼采本人纯粹反政治、反反犹、只关心个人成长。现代研究重新指出他的反平等、厌女、等级和文化政治，正是为了避免以学术纠错代替伦理审查。
 
@@ -2932,8 +2932,8 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 | 序言第4节，查拉图斯特拉 | `Der Mensch ist ein Seil, geknüpft zwischen Thier und Übermensch,—ein Seil über einem Abgrunde.` | 人是系在动物与超人之间的一根绳，一根悬在深渊上的绳。 | 保留“绳”而不抽象成“过渡阶段”，因为走索者随即使比喻变成肉身事故。 |
 | 序言第4节，查拉图斯特拉 | `dass er ein Übergang und ein Untergang ist` | 因为他是一个过渡和一个下沉。 | 译作“因为人既是过渡，也是下沉”。“下沉”保存序言的空间运动与太阳回声，亦可作“消逝”，以突出牺牲、衰亡和自我耗散；中文无法自动保存 `Übergang/Untergang` 的声响配对。 |
 | 序言第5节，查拉图斯特拉 | `man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können` | 人必须在自身中仍有混沌，才能生出一颗舞蹈的星。 | 保留“生出”而非“创造”，使混沌、怀孕和男性先知借用生育身体的关系仍可见。 |
-| 第一部《论三种变形》，查拉图斯特拉 | `Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad.` | 孩子是无辜和遗忘，是新开端、游戏和一个自行滚动的轮。 | 译作“孩子是无辜与遗忘，是一次新开始、一场游戏、一只自行滚动的轮”。它不是道德纯洁的幼儿崇拜。 |
-| 第一部《论身体的蔑视者》，查拉图斯特拉 | `Leib bin ich ganz und gar, und Nichts ausserdem` | 我完完全全是身体，此外无物。 | 保留断言强度；`Leib` 在本篇是有感受和组织能力的活身体，不宜淡化成“身体很重要”。 |
+| 第一部《论三种变形》，查拉图斯特拉 | `Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad, eine erste Bewegung, ein heiliges Ja-sagen.` | 孩子是无辜和遗忘，是一个新开端、一场游戏、一只自行滚动的轮、一次最初的运动、一个神圣的说“是”。 | 译作“孩子是无辜与遗忘，是一次新开始、一场游戏、一只自行滚动的轮、一次初始运动、一个神圣的肯定”。完整保留创造序列，但不把它误读成对道德纯洁童年的崇拜。 |
+| 第一部《论身体的蔑视者》，觉醒者／知者（由查拉图斯特拉引述或拟声） | `Leib bin ich ganz und gar, und Nichts ausserdem` | 我完完全全是身体，此外无物。 | 保留嵌套声部和断言强度；`Leib` 在本篇是有感受和组织能力的活身体，不宜淡化成“身体很重要”。 |
 | 第一部《论朋友》，查拉图斯特拉 | `Ich und Mich sind immer zu eifrig im Gespräche` | “我”与“我自己”总是过于热衷交谈。 | 译作“我与自身总在过分热烈地交谈”。`Ich/Mich` 的格位游戏难以照搬，重点是独白需要第三者打断。 |
 | 第一部《论赠予的德性》，查拉图斯特拉 | `Man vergilt einem Lehrer schlecht, wenn man immer nur der Schüler bleibt.` | 如果一个人一直只是学生，便是对教师不好的报答。 | 译作“永远只做学生，是对教师最坏的报答。”它由教师说出，仍保留“命令学生独立”的悖论。 |
 | 第二部《论自我克服》，生命对查拉图斯特拉说，后由他转述 | `Nur, wo Leben ist, da ist auch Wille: aber nicht Wille zum Leben, sondern—so lehre ich’s dich—Wille zur Macht!` | 只有在生命所在之处才有意志；但不是求生意志，而是——我是这样教你的——权力意志。 | “权力”不软化成“潜能”，也不预先缩成政治职位；插语必须保留，因为它显出生命先教查拉图斯特拉、他再转述给听众的声部层级。 |
@@ -2943,7 +2943,7 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 | 第三部《康复者》，鹰与蛇 | `Alles geht, Alles kommt zurück; ewig rollt das Rad des Seins.` | 一切离去，一切归来；存在之轮永远滚动。 | 保留直陈语气，同时注明是动物之歌。查拉图斯特拉随后称它们为“手摇风琴”，公式并未获得无条件认证。 |
 | 第三部《七印》，查拉图斯特拉 | `dem hochzeitlichen Ring der Ringe,—dem Ring der Wiederkunft!` | 那众环的婚戒——复归之环。 | `Wiederkunft` 在副歌中译“复归”，标题和概念讨论仍用通行的“永恒轮回”；婚姻欲望不能被抽成圆形宇宙图。 |
 | 第四部《夜行者之歌》第11节，查拉图斯特拉 | `Lust will aller Dinge Ewigkeit, will tiefe, tiefe Ewigkeit!` | 喜悦要一切事物的永恒，要深深的永恒。 | `Lust` 此处以“喜悦”为主译，以保持副歌的可读性，但还含欲求、享受、欢悦乃至感官快感；`Lust will ...` 把喜悦写成主动欲求自身、复归和整个世界的力量。“欲乐／欢悦／快感”只提示这项语义损失，不要求替换全书主译。第12节众人唱的是略有差异的圆舞歌副歌，不能反过来给这句标作合唱；`aller Dinge` 也不可省去。 |
-| 第四部多篇，驴 | `I-A` | 咿——啊。 | 德语驴叫在字形和声音上靠近 `Ja`。中文拟声无法同时保存双关，正文保留 `I-A/Ja` 并解释；不能直接把驴叫译成“是”，否则喜剧机关消失。 |
+| 第四部多篇，主要为驴；《驴之庆典》第1节由查拉图斯特拉复诵 | `I-A` | 咿——啊。 | 德语驴叫在字形和声音上靠近 `Ja`；查拉图斯特拉在《驴之庆典》第1节也把它喊得比驴更响。中文拟声无法同时保存双关，正文保留 `I-A/Ja` 并解释；不能直接译成“是”，否则喜剧机关及主人公被卷入仪式的反讽都会消失。 |
 | 第三部《走过》，查拉图斯特拉 | `wo man nicht mehr lieben kann, da soll man—vorübergehn!` | 在不能再爱的地方，人就应当走过去。 | 译作“在不能再爱的地方，人就应当走过。”`vorübergehen` 既是经过、离开，也可能成为逃避关系义务的漂亮借口。 |
 
 ## 从这些句子可以得到什么
@@ -2962,7 +2962,7 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 
 - Friedrich Nietzsche, *Also sprach Zarathustra*，eKGWB 数字校勘文本：[第一部](http://www.nietzschesource.org/eKGWB/Za-I)、[第二部](http://www.nietzschesource.org/eKGWB/Za-II)、[第三部](http://www.nietzschesource.org/eKGWB/Za-III)、[第四部](http://www.nietzschesource.org/eKGWB/Za-IV)；Nietzsche Source 当前只在这些地址稳定响应，故保留 `http`。它们是本专论关键定字的首选校勘体系与分部版本入口，实际完成层级以各部可追溯记录为准；序言与第一部现有记录只支持公共德文文本交叉核对，不暗示全部引句均已逐项完成 eKGWB 校勘。
 - Friedrich Nietzsche, [*Also sprach Zarathustra: Ein Buch für Alle und Keinen*，Project Gutenberg ebook 7205](https://www.gutenberg.org/ebooks/7205)；用于全文检索、篇章顺序与短句初核，不替代 eKGWB 的版本判断。
-- Friedrich Nietzsche, [*Also sprach Zarathustra*，Textlog 分篇索引](https://www.textlog.de/nietzsche/schriften/zarathustra)；用于给各章分析提供可直接复核的篇章锚点。
+- Friedrich Nietzsche, [*Also sprach Zarathustra*，Textlog 分篇索引](https://www.textlog.de/nietzsche/schriften/zarathustra/also-sprach-zarathustra)；用于给各章分析提供可直接复核的篇章锚点。
 - Friedrich Nietzsche, [*Also sprach Zarathustra IV*，Bibliotheca Augustana](https://www.tha.de/~harsch/germanica/Chronologie/19Jh/Nietzsche/nie_zar4.html)；用于交叉核对第四部全文及其篇章边界。
 - Friedrich Nietzsche, *Die fröhliche Wissenschaft*，[第二版序言](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/vorrede)、[§125“Der tolle Mensch”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/der-tolle-mensch)、[§341“Das grösste Schwergewicht”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/das-groesste-schwergewicht)与[§342“Incipit tragoedia”](https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/incipit-tragoedia)；用于追踪 `incipit parodia`、“上帝之死”、永恒轮回试验及《查拉图斯特拉》开端的前史。
 - Friedrich Nietzsche, [*Ecce Homo*，“Also sprach Zarathustra”章](https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/ecce-homo/chapter/11/)；用于核对尼采晚年对作品生成、音乐性和肯定问题的回顾性自述。
@@ -2982,7 +2982,7 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 - Stanley Rosen, *The Mask of Enlightenment: Nietzsche’s Zarathustra*, Cambridge University Press, 1995；用于讨论先知面具、启蒙姿态及其自我问题化。
 - Robert Gooding-Williams, [*Zarathustra’s Dionysian Modernism*](https://www.sup.org/books/theory-and-philosophy/zarathustras-dionysian-modernism), Stanford University Press, 2002；用于把永恒轮回理解为由情节逐步演出的思想戏剧，并连接身体、现代主义与政治问题。
 - Paul S. Loeb, [*The Death of Nietzsche’s Zarathustra*](https://www.cambridge.org/core/books/the-death-of-nietzsches-zarathustra/B601A13713F99AA2A9CAB0507DF06AF3), Cambridge University Press, 2010；用于永恒轮回的宇宙论强读、主人公死亡叙事及第四部地位之争。
-- Dagmar Kiesel, [*Selbstaufhebung der Person in “Also sprach Zarathustra” IV: Warum die höheren Menschen in Zarathustras Höhle sitzen*](https://cris.fau.de/publications/124022184/?lang=de_DE), Königshausen & Neumann, 2015；用于把“更高的人”解释为查拉图斯特拉内部冲突驱力和视角的戏剧化分裂。
+- Dagmar Kiesel, [*Selbstaufhebung der Person in “Also sprach Zarathustra” IV: Warum die höheren Menschen in Zarathustras Höhle sitzen*](https://cris.fau.de/publications/124022184/), Königshausen & Neumann, 2015；用于把“更高的人”解释为查拉图斯特拉内部冲突驱力和视角的戏剧化分裂。
 - Ruth Abbey, [*Nietzsche’s Middle Period*](https://academic.oup.com/book/4955), Oxford University Press, 2000；用于区分中期作品与《查拉图斯特拉》时期的性别、友谊和个体性立场。
 - John Richardson, [*Nietzsche’s System*](https://academic.oup.com/book/25544), Oxford University Press, 1996；用于呈现权力意志、价值与视角主义的系统性强读。
 - Bernard Reginster, [*The Affirmation of Life: Nietzsche on Overcoming Nihilism*](https://books.google.com/books/about/The_Affirmation_of_Life.html?id=9_Y47pavtUEC), Harvard University Press, 2006；用于钢人化“克服虚无主义—权力意志—生命肯定”的连贯解释路线。
@@ -3005,7 +3005,7 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 - Ian D. Dunkle, [“Nietzsche’s Concept of Health”](https://journals.publishing.umich.edu/ergo/article/id/2235/download/pdf/), *Ergo: An Open Access Journal of Philosophy*, 2022；用于把健康理解为回应自身动力处境的能力，并讨论其与功能损伤的相容性。
 - Gary Shapiro, [“Dogs, Domestication, and the Ego”](https://scholarship.richmond.edu/philosophy-faculty-publications/71/), in *A Nietzschean Bestiary: Becoming Animal Beyond Docile and Brutal*, 2004；用于辨析狗、蛇、鹰等动物声部如何共同承载永恒轮回的戏剧呈现。
 - Ruth Abbey, [“One Cannot Be Too Kind about Women”](https://academic.oup.com/book/4955/chapter-abstract/147401553), in *Nietzsche’s Middle Period*, 2000；用于呈现中期作品中较非本质主义、较少敌意的女性观。
-- Julian Young, [“Nietzsche and Women”](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162?login=false), in *The Oxford Handbook of Nietzsche*, 2013；用于定位 1883 年前后反女权和厌女表达的明显转折。
+- Julian Young, [“Nietzsche and Women”](https://academic.oup.com/edited-volume/38564/chapter-abstract/334359162), in *The Oxford Handbook of Nietzsche*, 2013；用于定位 1883 年前后反女权和厌女表达的明显转折。
 - Dagmar Kiesel, [“‘Unter Töchtern der Wüste’: Islamische Sinnlichkeit und christliche Sexualfeindlichkeit bei Nietzsche”](https://doi.org/10.1515/9783110606478-020), in Marco Brusotti, Michael McNeal, Corinna Schubert and Herman Siemens, eds., *European/Supra-European: Cultural Encounters in Nietzsche’s Philosophy*, De Gruyter, 2020, pp. 313–332；用于把“伊斯兰感性”作为反基督教禁欲的竞争性解释，同东方主义批判并列。
 - Michel Foucault, [“Nietzsche, Genealogy, History”](https://doi.org/10.1515/9781501741913-008), trans. Donald F. Bouchard and Sherry Simon, in Donald F. Bouchard, ed., *Language, Counter-Memory, Practice: Selected Essays and Interviews*, Cornell University Press, 1977, pp. 139–164；法文原文发表于 1971 年，用于追踪谱系对起源、连续史、出身、涌现和身体的重构。
 - Michioki Katsu, [“Entwürfen und Thematik von *Zarathustra IV*”](https://www.jstage.jst.go.jp/article/philosophy/2012/63/2012_185/_article/-char/en), *Philosophy (Tetsugaku)*, 2012；用于第四部草稿、怜悯考验、共同欢庆与驴节双义的分析。
@@ -3025,3 +3025,5 @@ Nietzsche Source 的 eKGWB 是德文引句的首选校勘体系，实际核验�
 - Klassik Stiftung Weimar, [*Nietzsche in National Socialism: A Small Exhibition on a Major Topic*](https://doi.org/10.26013/ksw.pub_00000877), 2025；用于核查尼采档案馆、Baeumler、纳粹机构化接受及纳粹内部差异。
 - Klassik Stiftung Weimar, [“Die gefälschten Briefe der Elisabeth Förster-Nietzsche”](https://blog-archiv.klassik-stiftung.de/die-gefaelschten-briefe-der-elisabeth-foerster-nietzsche/)；用于核对伪造书信的具体档案事实，不把它外推为对全部文本和接受史的解释。
 - [Notre Dame Philosophical Reviews：*Nietzsche’s Great Politics* 书评](https://ndpr.nd.edu/reviews/nietzsches-great-politics/)；用于区分尼采的政治哲学、可能的实际议程与战后去政治化解释。
+- Stanford University Press，[*The Complete Works of Friedrich Nietzsche*](https://www.sup.org/nietzsche)，系列说明，访问于 2026 年 7 月 30 日；用于精确版本史：Colli 与 Montinari 于 1961 年决定建立以魏玛尼采笔记本为基础的定本式批校本，意大利文卷册从 1964 年起出版，德文和法文卷册从 1967 年起出版。
+- Helmut Heit，[“Warum Nietzsche Weltdokumentenerbe ist”](https://magazin.klassik-stiftung.de/de/helmut-heit/)，Klassik Stiftung Weimar，2025 年 4 月 11 日；作为机构材料，用于确认 Colli 与 Montinari 自 1960 年代依据魏玛原件工作、德文批校本工程于 1967 年创立，以及《权力意志》的身后编纂物性质；不用于证明精确的 1961 或 1964 年日期。
