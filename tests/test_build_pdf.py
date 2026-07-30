@@ -13,6 +13,28 @@ PDF_DEPS_AVAILABLE = all(
 
 @unittest.skipUnless(PDF_DEPS_AVAILABLE, "PDF runtime dependencies are unavailable")
 class BuildPdfTests(unittest.TestCase):
+    def test_quote_box_does_not_double_explicit_line_breaks(self) -> None:
+        from scripts.build_pdf import (
+            get_book_config,
+            make_styles,
+            quote_box,
+            register_fonts,
+        )
+
+        config = get_book_config("de")
+        fonts = register_fonts(config)
+        styles = make_styles(config, fonts)
+
+        box = quote_box(
+            ["erste Zeile<br>", "zweite Zeile"],
+            styles["quote"],
+            fonts,
+            400,
+        )
+        paragraph = box._cellvalues[0][0]
+
+        self.assertEqual(paragraph.text, "erste Zeile<br/>zweite Zeile")
+
     def test_language_configuration_selects_metadata_and_typography(self) -> None:
         from scripts.build_pdf import get_book_config, make_styles, register_fonts
 

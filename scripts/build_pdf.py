@@ -571,7 +571,11 @@ def quote_box(
     fonts: FontSet,
     available_width: float,
 ):
-    rendered_text = "<br/>".join(inline_markup(line, fonts) for line in lines)
+    rendered_lines = [
+        re.sub(r"<br/>\Z", "", inline_markup(line, fonts), count=1)
+        for line in lines
+    ]
+    rendered_text = "<br/>".join(rendered_lines)
     box = Table(
         [[Paragraph(rendered_text, style)]],
         colWidths=[available_width],

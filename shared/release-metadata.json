@@ -75,8 +75,8 @@
       "pdf": {
         "path": "pdf/zarathustra-analysis-en.pdf",
         "page_count": 146,
-        "byte_size": 682157,
-        "sha256": "900b83fda9438a8297bc3e21004be6aaafa97d618af8a5e92cddaab146f7263d",
+        "byte_size": 682117,
+        "sha256": "0ccaa52c8795cc240d28260514cf92049c7a9e2eaab99674c9e04ca32d06c8fe",
         "h1_heading_coverage": "16/16",
         "link_annotation_count": 203,
         "external_uri_annotation_count": 172,
@@ -103,8 +103,8 @@
       "pdf": {
         "path": "pdf/zarathustra-analyse-de.pdf",
         "page_count": 153,
-        "byte_size": 726882,
-        "sha256": "d3c7e231879f7518bfbcfe5b2f790301a8331bb917da69d72fec0358422eac8f",
+        "byte_size": 726891,
+        "sha256": "a9dddf3377e2ca41d8fe994e1609a350d02a52030beda2dec3e343de94a0dd41",
         "h1_heading_coverage": "16/16",
         "link_annotation_count": 204,
         "external_uri_annotation_count": 172,
